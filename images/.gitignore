@@ -1,0 +1,16 @@
+# Simulation output
+*.vcd
+*.out
+*_sim
+riscv_sim
+control_unit_sim
+
+# Icarus Verilog temporary files
+*.vvp
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

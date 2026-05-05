@@ -1,0 +1,13 @@
+# Simulation output
+control_unit_sim
+riscv_sim
+*.vcd
+*.out
+*.vvp
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

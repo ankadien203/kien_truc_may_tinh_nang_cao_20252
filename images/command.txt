@@ -1,0 +1,4 @@
+1, iverilog -o control_unit_sim src/control_unit.v tb/tb_control_unit.v
+2, vvp control_unit_sim
+3, iverilog -o riscv_sim src/control_unit.v src/alu.v src/regfile.v src/imm_gen.v src/branch_comp.v src/imem.v src/dmem.v src/riscv_top.v tb/tb_riscv_top.v
+4, vvp riscv_sim
